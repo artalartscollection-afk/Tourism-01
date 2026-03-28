@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages - Adventure Trails Tourism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Adventure Trails</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="destinations.html">Destinations <span class="dropdown-arrow">▾</span></a>
+                        <div class="dropdown-container">
+                            <div class="dropdown-image">
+                                <img src="images/photo-1506905925346-21bda4d32df4.webp" alt="Destinations">
+                                <div class="dropdown-image-content">
+                                    <h4>Explore the World</h4>
+                                    <p>Discover amazing adventures</p>
+                                </div>
+                            </div>
+                            <ul class="dropdown">
+                                <li><a href="destination-everest.html"><span class="dropdown-icon">🏔️</span> Everest Base Camp</a></li>
+                                <li><a href="destination-annapurna.html"><span class="dropdown-icon">🥾</span> Annapurna Circuit</a></li>
+                                <li><a href="destination-ladakh.html"><span class="dropdown-icon">🏜️</span> Ladakh</a></li>
+                                <li><a href="destination-bhutan.html"><span class="dropdown-icon">🛕</span> Bhutan</a></li>
+                                <li><a href="destination-swiss.html"><span class="dropdown-icon">⛰️</span> Swiss Alps</a></li>
+                                <li class="dropdown-view-all"><a href="destinations.html">View All Destinations →</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="packages.html">Packages <span class="dropdown-arrow">▾</span></a>
+                        <div class="dropdown-container dropdown-compact">
+                            <ul class="dropdown">
+                                <li><a href="packages.html#trekking"><span class="dropdown-icon">🥾</span> Trekking Adventures</a></li>
+                                <li><a href="packages.html#climbing"><span class="dropdown-icon">🧗</span> Mountain Climbing</a></li>
+                                <li><a href="packages.html#cultural"><span class="dropdown-icon">🏛️</span> Cultural Tours</a></li>
+                                <li><a href="packages.html#wildlife"><span class="dropdown-icon">🦁</span> Wildlife Safaris</a></li>
+                                <li><a href="packages.html#water"><span class="dropdown-icon">🚣</span> Water Sports</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header destination-hero" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/photo-1506905925346-21bda4d32df4.webp') center/cover;">
+        <div class="container">
+            <h2>Our Adventure Packages</h2>
+            <p>All-inclusive guided adventures with expert leadership, equipment, and support.</p>
+        </div>
+    </section>
+
+    <section class="packages">
+        <div class="container">
+            <div class="packages-grid">
+                <!-- Himalayan Trek -->
+                <div class="package-card" id="himalayan">
+                    <img src="images/photo-1506905925346-21bda4d32df4.webp" alt="Himalayan Trek">
+                    <div class="package-info">
+                        <h3>Himalayan Trek</h3>
+                        <div class="package-meta">
+                            <span>📍 Nepal</span>
+                            <span>⏱️ 12 days</span>
+                        </div>
+                        <p class="package-price">$2,499</p>
+                        <ul class="package-features">
+                            <li>Expert Sherpa guides</li>
+                            <li>All permits and fees included</li>
+                            <li>High-altitude acclimatization schedule</li>
+                            <li>Porter service included</li>
+                            <li>Emergency oxygen and medical support</li>
+                        </ul>
+                        <form action="#" method="POST" class="booking-form">
+                            <div class="form-group">
+                                <label for="name1">Full Name</label>
+                                <input type="text" id="name1" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email1">Email Address</label>
+                                <input type="email" id="email1" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date1">Preferred Start Date</label>
+                                <input type="date" id="date1" name="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Amazon Rainforest Expedition -->
+                <div class="package-card" id="amazon">
+                    <img src="images/photo-1448375240586-882707db888b.webp" alt="Amazon Expedition">
+                    <div class="package-info">
+                        <h3>Amazon Rainforest Expedition</h3>
+                        <div class="package-meta">
+                            <span>📍 Brazil</span>
+                            <span>⏱️ 10 days</span>
+                        </div>
+                        <p class="package-price">$1,899</p>
+                        <ul class="package-features">
+                            <li>Expert jungle guides</li>
+                            <li>Canoe and equipment included</li>
+                            <li>Wildlife tracking sessions</li>
+                            <li>Night camping in hammocks</li>
+                            <li>Visit to indigenous communities</li>
+                        </ul>
+                        <form action="#" method="POST" class="booking-form">
+                            <div class="form-group">
+                                <label for="name2">Full Name</label>
+                                <input type="text" id="name2" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email2">Email Address</label>
+                                <input type="email" id="email2" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date2">Preferred Start Date</label>
+                                <input type="date" id="date2" name="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Sahara Desert Safari -->
+                <div class="package-card" id="sahara">
+                    <img src="images/photo-1509316785289-025f5b846b35.webp" alt="Desert Safari">
+                    <div class="package-info">
+                        <h3>Sahara Desert Safari</h3>
+                        <div class="package-meta">
+                            <span>📍 Morocco</span>
+                            <span>⏱️ 8 days</span>
+                        </div>
+                        <p class="package-price">$1,599</p>
+                        <ul class="package-features">
+                            <li>4x4 desert vehicles</li>
+                            <li>Bedouin guide team</li>
+                            <li>Oasis camping experiences</li>
+                            <li>Star navigation sessions</li>
+                            <li>Traditional meals included</li>
+                        </ul>
+                        <form action="#" method="POST" class="booking-form">
+                            <div class="form-group">
+                                <label for="name3">Full Name</label>
+                                <input type="text" id="name3" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email3">Email Address</label>
+                                <input type="email" id="email3" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date3">Preferred Start Date</label>
+                                <input type="date" id="date3" name="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Patagonian Glacier Hike -->
+                <div class="package-card" id="patagonia">
+                    <img src="images/photo-1501785888041-af3ef285b470.webp" alt="Patagonia Hike">
+                    <div class="package-info">
+                        <h3>Patagonian Glacier Hike</h3>
+                        <div class="package-meta">
+                            <span>📍 Argentina/Chile</span>
+                            <span>⏱️ 9 days</span>
+                        </div>
+                        <p class="package-price">$2,199</p>
+                        <ul class="package-features">
+                            <li>Expert mountain guides</li>
+                            <li>Technical gear included</li>
+                            <li>Glacier safety training</li>
+                            <li>Leave-no-trace principles</li>
+                            <li>Photography workshops</li>
+                        </ul>
+                        <form action="#" method="POST" class="booking-form">
+                            <div class="form-group">
+                                <label for="name4">Full Name</label>
+                                <input type="text" id="name4" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email4">Email Address</label>
+                                <input type="email" id="email4" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date4">Preferred Start Date</label>
+                                <input type="date" id="date4" name="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Volcano Trekking -->
+                <div class="package-card" id="volcano">
+                    <img src="images/photo-1462332420958-a05d1e002413.webp" alt="Volcano Trek">
+                    <div class="package-info">
+                        <h3>Volcano Trekking</h3>
+                        <div class="package-meta">
+                            <span>📍 Indonesia</span>
+                            <span>⏱️ 7 days</span>
+                        </div>
+                        <p class="package-price">$1,799</p>
+                        <ul class="package-features">
+                            <li>Certified volcanology guides</li>
+                            <li>Safety gear and briefings included</li>
+                            <li>Lava field exploration</li>
+                            <li>Hot springs visit</li>
+                            <li>Cultural village tours</li>
+                        </ul>
+                        <form action="#" method="POST" class="booking-form">
+                            <div class="form-group">
+                                <label for="name5">Full Name</label>
+                                <input type="text" id="name5" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email5">Email Address</label>
+                                <input type="email" id="email5" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date5">Preferred Start Date</label>
+                                <input type="date" id="date5" name="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- Grand Canyon Whitewater -->
+                <div class="package-card" id="grandcanyon">
+                    <img src="images/photo-1474044159687-1ee9f3a51722.webp" alt="Grand Canyon Rafting">
+                    <div class="package-info">
+                        <h3>Grand Canyon Whitewater</h3>
+                        <div class="package-meta">
+                            <span>📍 USA</span>
+                            <span>⏱️ 5 days</span>
+                        </div>
+                        <p class="package-price">$1,299</p>
+                        <ul class="package-features">
+                            <li>Certified river guides</li>
+                            <li>All rafting gear included</li>
+                            <li>Class III-IV rapids</li>
+                            <li>Camping along the river</li>
+                            <li>Educational geology talks</li>
+                        </ul>
+                        <form action="#" method="POST" class="booking-form">
+                            <div class="form-group">
+                                <label for="name6">Full Name</label>
+                                <input type="text" id="name6" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email6">Email Address</label>
+                                <input type="email" id="email6" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date6">Preferred Start Date</label>
+                                <input type="date" id="date6" name="date" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Book Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h3 class="footer-logo">Adventure Trails</h3>
+                        <p>Creating unforgettable adventure experiences since 2010. Your journey into the wild starts here.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">📘</a>
+                            <a href="#" aria-label="Instagram">📸</a>
+                            <a href="#" aria-label="Twitter">🐦</a>
+                            <a href="#" aria-label="YouTube">▶️</a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="destinations.html">Destinations</a></li>
+                            <li><a href="packages.html">Packages</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Popular Packages</h4>
+                        <ul>
+                            <li><a href="packages.html#himalayan">Himalayan Trek</a></li>
+                            <li><a href="packages.html#amazon">Amazon Expedition</a></li>
+                            <li><a href="packages.html#sahara">Sahara Desert Safari</a></li>
+                            <li><a href="packages.html#patagonia">Patagonia Glacier</a></li>
+                            <li><a href="packages.html#grandcanyon">Grand Canyon Rafting</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact Info</h4>
+                        <ul>
+                            <li>📍 123 Adventure Way, Explorer City</li>
+                            <li>📞 +1 (555) 123-4567</li>
+                            <li>✉️ info@adventuretrails.example</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Adventure Trails Tourism. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
